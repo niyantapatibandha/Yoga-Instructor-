@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga Wellness | Certified Instructor</title>
+    <meta name="description"
+        content="Professional yoga training, offering offline and online sessions in Ashtanga, Vinyasa, Hatha, Iyengar, and Meditation.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sage: {
+                            50: '#f4f7f4',
+                            100: '#e3ebe3',
+                            200: '#c7d8c7',
+                            300: '#9fbd9f',
+                            400: '#759d75',
+                            500: '#558055',
+                            600: '#406540',
+                            700: '#355135',
+                            800: '#2d412d',
+                            900: '#263626',
+                        },
+                        earth: {
+                            50: '#fdfbf7',
+                            100: '#f5f0e6',
+                            200: '#e5d9c5',
+                            800: '#5c4d3c',
+                            900: '#4a3b2c',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // Replace 'YOUR_PUBLIC_KEY' with your actual Public Key from EmailJS
+            emailjs.init("N35q-m3aVa5EtYsby");
+        })();
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/styles.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="text-gray-800 antialiased selection:bg-sage-200 selection:text-sage-900">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-12">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-serif text-2xl font-semibold tracking-wide text-sage-900">
+                        <i class="fa-solid fa-leaf text-sage-500 mr-2"></i>Anuyog
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="text-gray-700 hover:text-sage-600 font-medium transition-colors">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-sage-600 font-medium transition-colors">About</a>
+                    <a href="#expertise"
+                        class="text-gray-700 hover:text-sage-600 font-medium transition-colors">Expertise</a>
+                    <a href="#contact"
+                        class="px-5 py-2.5 rounded-full bg-sage-700 text-white hover:bg-sage-800 font-medium transition-colors shadow-sm hover:shadow-md">
+                        Book Session
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-sage-600 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden absolute w-full bg-earth-50 shadow-lg border-t border-earth-100">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#home"
+                    class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-sage-600 hover:bg-sage-50">Home</a>
+                <a href="#about"
+                    class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-sage-600 hover:bg-sage-50">About</a>
+                <a href="#expertise"
+                    class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-sage-600 hover:bg-sage-50">Expertise</a>
+                <a href="#contact"
+                    class="block px-3 py-3 rounded-md text-base font-medium text-sage-700 font-bold hover:bg-sage-50">Book
+                    Session</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
+                <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left fade-in-up">
+                    <span class="text-sage-600 font-semibold tracking-wider uppercase text-sm mb-4 block">Certified Yoga
+                        Instructor</span>
+                    <h1
+                        class="font-serif text-5xl tracking-tight font-bold text-gray-900 sm:text-6xl md:text-7xl lg:leading-tight mb-6">
+                        Find Balance,<br>
+                        <span class="text-sage-700">Inner Peace</span> & Strength
+                    </h1>
+                    <p
+                        class="mt-3 text-base text-gray-600 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
+                        Join me for transformative offline and online yoga sessions. Specializing in traditional
+                        practices adapted for modern lifestyles.
+                    </p>
+                    <div class="mt-8 sm:max-w-lg sm:mx-auto sm:text-center lg:text-left lg:mx-0">
+                        <a href="#contact"
+                            class="inline-flex items-center justify-center px-8 py-3.5 border border-transparent text-base font-medium rounded-full text-white bg-sage-700 hover:bg-sage-800 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                            Book a Session
+                            <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#about"
+                            class="ml-4 inline-flex items-center justify-center px-8 py-3.5 border-2 border-sage-200 text-base font-medium rounded-full text-sage-800 hover:bg-sage-50 transition-all duration-300">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+
+                <div class="mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center fade-in-up"
+                    style="transition-delay: 0.2s;">
+                    <div class="relative mx-auto w-full rounded-2xl shadow-2xl lg:max-w-md overflow-hidden hover-lift">
+                        <!-- Decorative blob -->
+                        <div
+                            class="absolute -top-10 -right-10 w-40 h-40 bg-earth-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob">
+                        </div>
+                        <img class="w-full object-cover rounded-2xl h-[500px]" src="./assets/yoga_hero.jpg"
+                            alt="Yoga Instructor meditating">
+
+                        <div
+                            class="absolute bottom-6 left-6 right-6 glass p-4 rounded-xl flex items-center justify-between">
+                            <div>
+                                <p class="text-sm font-semibold text-gray-900">Online & Offline</p>
+                                <p class="text-xs text-gray-600">Sessions Available</p>
+                            </div>
+                            <div
+                                class="h-10 w-10 rounded-full bg-sage-100 flex items-center justify-center text-sage-600">
+                                <i class="fa-solid fa-video"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Background decorative shape -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-earth-100 opacity-50 -z-10"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+                <div class="fade-in-up mb-12 lg:mb-0">
+                    <img src="./assets/instructor.jpg?v=2" alt="Yoga Instructor"
+                        class="rounded-3xl shadow-xl w-full h-[600px] object-cover">
+                </div>
+                <div class="fade-in-up" style="transition-delay: 0.2s;">
+                    <h2 class="font-serif text-4xl font-bold text-gray-900 mb-6">About Your Instructor</h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Namaste. I am a certified yoga teacher dedicated to sharing the profound physical, mental, and
+                        spiritual benefits of traditional yoga practices.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Whether you are looking to build strength through Ashtanga, find flow in Vinyasa, or seek
+                        stillness through Meditation and Pranayama, I offer personalized guidance. My sessions are
+                        designed for all levels, ensuring a safe and supportive environment whether we meet in person or
+                        virtually.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="bg-earth-50 p-6 rounded-2xl border border-earth-100">
+                            <i class="fa-solid fa-location-dot text-3xl text-sage-500 mb-4"></i>
+                            <h3 class="font-bold text-gray-900 mb-2">Offline Sessions</h3>
+                            <p class="text-gray-600 text-sm">Join me for in-person sessions with hands-on adjustments.
+                            </p>
+                        </div>
+                        <div class="bg-earth-50 p-6 rounded-2xl border border-earth-100">
+                            <i class="fa-solid fa-laptop text-3xl text-sage-500 mb-4"></i>
+                            <h3 class="font-bold text-gray-900 mb-2">Online Classes</h3>
+                            <p class="text-gray-600 text-sm">Practice from the comfort of your home via Zoom.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="py-24 bg-earth-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in-up">
+                <span class="text-sage-600 font-semibold tracking-wider uppercase text-sm mb-2 block">My
+                    Offerings</span>
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-gray-900 mb-6">Areas of Expertise</h2>
+                <p class="text-lg text-gray-600">Discover a holistic approach to wellness through diverse yoga
+                    disciplines tailored to your needs.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 fade-in-up border border-gray-100">
+                    <div class="w-14 h-14 rounded-full bg-sage-100 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-wind text-2xl text-sage-700"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Pranayama</h3>
+                    <p class="text-gray-600 text-sm">Master your life force through ancient breathing techniques to calm
+                        the mind and energize the body.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 fade-in-up border border-gray-100"
+                    style="transition-delay: 0.1s;">
+                    <div class="w-14 h-14 rounded-full bg-sage-100 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-eye-slash text-2xl text-sage-700"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Pratyahara</h3>
+                    <p class="text-gray-600 text-sm">Withdrawal of senses to turn inward, creating the foundation for
+                        deep meditation and self-awareness.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 fade-in-up border border-gray-100"
+                    style="transition-delay: 0.2s;">
+                    <div class="w-14 h-14 rounded-full bg-sage-100 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-om text-2xl text-sage-700"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Meditation</h3>
+                    <p class="text-gray-600 text-sm">Guided practices to cultivate mindfulness, reduce stress, and find
+                        profound inner stillness.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 fade-in-up border border-gray-100"
+                    style="transition-delay: 0.3s;">
+                    <div class="w-14 h-14 rounded-full bg-sage-100 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-droplet text-2xl text-sage-700"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Jala Neti (Nasal Cleansing)</h3>
+                    <p class="text-gray-600 text-sm">Traditional yogic cleansing technique for the nasal passages to
+                        improve breathing and clear the mind.</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div
+                    class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 fade-in-up border border-gray-100">
+                    <div class="w-14 h-14 rounded-full bg-earth-200 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-sun text-2xl text-earth-800"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Hatha Yoga</h3>
+                    <p class="text-gray-600 text-sm">A gentle, foundational practice focusing on physical postures and
+                        breath control to balance sun and moon energies.</p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 fade-in-up border border-gray-100"
+                    style="transition-delay: 0.1s;">
+                    <div class="w-14 h-14 rounded-full bg-earth-200 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-fire text-2xl text-earth-800"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Ashtanga Yoga</h3>
+                    <p class="text-gray-600 text-sm">A vigorous, dynamic style following a specific sequence of postures
+                        to build intense internal heat and purify the body.</p>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 fade-in-up border border-gray-100"
+                    style="transition-delay: 0.2s;">
+                    <div class="w-14 h-14 rounded-full bg-earth-200 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-water text-2xl text-earth-800"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Vinyasa Yoga</h3>
+                    <p class="text-gray-600 text-sm">A fluid, movement-intensive practice where postures are seamlessly
+                        linked together with the breath.</p>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 fade-in-up border border-gray-100"
+                    style="transition-delay: 0.3s;">
+                    <div class="w-14 h-14 rounded-full bg-earth-200 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-cube text-2xl text-earth-800"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Iyengar Yoga</h3>
+                    <p class="text-gray-600 text-sm">Focuses on precision and alignment, utilizing props like blocks and
+                        straps to achieve perfect posture.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="py-24 bg-white relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-sage-900 rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row fade-in-up">
+
+                <!-- Left Info Panel -->
+                <div class="md:w-5/12 p-10 md:p-12 bg-sage-800 text-white flex flex-col justify-between">
+                    <div>
+                        <h2 class="font-serif text-3xl font-bold mb-4">Start Your Journey</h2>
+                        <p class="text-sage-100 mb-8 leading-relaxed">
+                            Ready to transform your life? Fill out the form to inquire about sessions, pricing, or to
+                            book your first class.
+                        </p>
+
+                        <div class="space-y-6">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 rounded-full bg-sage-700 flex items-center justify-center mr-4">
+                                    <i class="fa-solid fa-envelope text-sage-200"></i>
+                                </div>
+                                <span>anujapatibandha20@gmail.com</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 rounded-full bg-sage-700 flex items-center justify-center mr-4">
+                                    <i class="fa-solid fa-phone text-sage-200"></i>
+                                </div>
+                                <span>+91 1234567890</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12">
+                        <p class="text-sm text-sage-300 mb-4">Follow on social media</p>
+                        <div class="flex space-x-4">
+                            <a href="#"
+                                class="w-10 h-10 rounded-full bg-sage-700 flex items-center justify-center hover:bg-sage-600 transition-colors">
+                                <i class="fa-brands fa-instagram text-white"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Form Panel using Formspree -->
+                <div class="md:w-7/12 p-10 md:p-12 bg-white">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Send a Message</h3>
+
+                    <!-- EmailJS Integration -->
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="firstName" class="block text-sm font-medium text-gray-700 mb-2">First
+                                    Name</label>
+                                <input type="text" name="firstName" id="firstName" required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-all bg-gray-50 outline-none">
+                            </div>
+                            <div>
+                                <label for="lastName" class="block text-sm font-medium text-gray-700 mb-2">Last
+                                    Name</label>
+                                <input type="text" name="lastName" id="lastName"
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-all bg-gray-50 outline-none">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                                <input type="email" name="email" id="email" required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-all bg-gray-50 outline-none">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" name="phone" id="phone"
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-all bg-gray-50 outline-none">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="confirmEmail" class="block text-sm font-medium text-gray-700 mb-2">Confirm Email Address</label>
+                            <input type="email" id="confirmEmail" required autocomplete="off"
+                                class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-all bg-gray-50 outline-none"
+                                placeholder="Re-enter your email address">
+                        </div>
+
+                        <div>
+                            <label for="interest" class="block text-sm font-medium text-gray-700 mb-2">Session
+                                Type</label>
+                            <select name="interest" id="interest" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-all bg-gray-50 outline-none">
+                                <option value="" disabled selected hidden>Select Session Type</option>
+                                <option value="offline group session">Offline Group Session</option>
+                                <option value="online group session">Online Group Session</option>
+                                <option value="1 on 1 session">1 on 1 Session</option>
+                                <option value="other inquiry">Other Inquiry</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea name="message" id="message" rows="4" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-all bg-gray-50 outline-none resize-none"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full bg-sage-700 text-white font-semibold py-4 rounded-lg hover:bg-sage-800 transition-colors shadow-md hover:shadow-lg">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0">
+                <a href="#" class="font-serif text-2xl font-semibold tracking-wide text-white">
+                    <i class="fa-solid fa-leaf text-sage-500 mr-2"></i>Anuyog
+                </a>
+                <p class="mt-2 text-sm text-gray-400">© 2026 Anuyog. All rights reserved.</p>
+            </div>
+
+            <div class="flex space-x-6">
+                <a href="privacy.html" class="text-gray-400 hover:text-white transition-colors">Privacy Policy</a>
+                <a href="terms.html" class="text-gray-400 hover:text-white transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Popup Modal -->
+    <div id="popup-overlay" class="popup-overlay" role="dialog" aria-modal="true" aria-labelledby="popup-title-text">
+        <div class="popup-box">
+            <div id="popup-icon" class="popup-icon">
+                <i id="popup-icon-i" class="fa-solid fa-check"></i>
+            </div>
+            <p id="popup-title-text" class="popup-title"></p>
+            <p id="popup-message-text" class="popup-message"></p>
+            <button id="popup-close-btn" class="popup-close-btn" onclick="closePopup()">Got it</button>
+        </div>
+    </div>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
